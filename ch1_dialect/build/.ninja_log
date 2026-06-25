@@ -1,0 +1,7 @@
+# ninja log v5
+1	8	1782200533537744300	include/DemoDialect/DemoOps.h.inc	99c88693d565e093
+9	1583	1782200535112722225	CMakeFiles/DemoDialect.dir/lib/DemoDialect/DemoDialect.cpp.o	994f84763c19e9ae
+1	8	1782200533537744300	/home/ubuntu/mlir/test/my_dialect/build/include/DemoDialect/DemoOps.h.inc	99c88693d565e093
+9	1594	1782200535123722070	CMakeFiles/main.dir/tools/main.cpp.o	f954f8a7c748b1ee
+1584	1595	1782200535125722043	libDemoDialect.a	9886919bdc321a66
+1595	1781	1782200535307719492	main	b49fb2c9df6c41b5

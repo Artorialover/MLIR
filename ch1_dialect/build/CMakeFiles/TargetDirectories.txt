@@ -1,0 +1,13 @@
+/home/ubuntu/mlir/test/my_dialect/build/CMakeFiles/intrinsics_gen.dir
+/home/ubuntu/mlir/test/my_dialect/build/CMakeFiles/omp_gen.dir
+/home/ubuntu/mlir/test/my_dialect/build/CMakeFiles/acc_gen.dir
+/home/ubuntu/mlir/test/my_dialect/build/CMakeFiles/RISCVTargetParserTableGen.dir
+/home/ubuntu/mlir/test/my_dialect/build/CMakeFiles/mlir-tablegen-targets.dir
+/home/ubuntu/mlir/test/my_dialect/build/CMakeFiles/mlir-headers.dir
+/home/ubuntu/mlir/test/my_dialect/build/CMakeFiles/mlir-generic-headers.dir
+/home/ubuntu/mlir/test/my_dialect/build/CMakeFiles/mlir-doc.dir
+/home/ubuntu/mlir/test/my_dialect/build/CMakeFiles/DemoOpsGen.dir
+/home/ubuntu/mlir/test/my_dialect/build/CMakeFiles/DemoDialect.dir
+/home/ubuntu/mlir/test/my_dialect/build/CMakeFiles/main.dir
+/home/ubuntu/mlir/test/my_dialect/build/CMakeFiles/edit_cache.dir
+/home/ubuntu/mlir/test/my_dialect/build/CMakeFiles/rebuild_cache.dir
